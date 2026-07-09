@@ -1,0 +1,19 @@
+[project]
+name = "pymongo-test"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Anton Bilyi",email = "anthonybelyj@protonmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mongoengine (>=0.29.3,<0.30.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "pika (>=1.4.1,<2.0.0)",
+    "faker (>=40.28.1,<41.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
